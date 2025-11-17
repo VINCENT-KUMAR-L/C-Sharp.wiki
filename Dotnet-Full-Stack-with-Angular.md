@@ -1,2 +1,2 @@
-# Day 1 (Learn of the Basics
+# Day 1 (Learn of the Basics)
 
